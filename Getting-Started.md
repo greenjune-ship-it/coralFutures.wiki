@@ -34,3 +34,9 @@
    # Replace with your email address
    DEFAULT_FROM_EMAIL = ''
    ```
+
+6. Run tests
+
+   ```
+   python ...
+   ```
