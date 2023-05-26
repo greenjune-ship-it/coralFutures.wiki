@@ -1,15 +1,36 @@
-# Create Python virtual environment
+1. Create Python virtual environment
 
-python -m venv .venv
+   ```
+   python -m venv .venv
+   ```
 
-# Activate Environment
+2. Activate Environment
 
-source .venv/bin/activate
+   ```
+   source .venv/bin/activate
+   ```
 
-# Install poetry
+3. Install poetry
 
-pip install poetry
+   ```
+   pip install poetry
+   ```
 
-# Restore environemnt from the lock file
+4. Restore the environment from the lock file
 
-poetry install
+   ```
+   poetry install
+   ```
+
+5. Create `.env` file to store the secrets safely
+
+   ```
+   # Django Secret Key
+   SECRET_KEY = ''
+   # Replace with your SendGrid username
+   EMAIL_HOST_USER = ''
+   # Replace with your SendGrid API key
+   EMAIL_HOST_PASSWORD = ''
+   # Replace with your email address
+   DEFAULT_FROM_EMAIL = ''
+   ```
